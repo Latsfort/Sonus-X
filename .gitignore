@@ -1,0 +1,47 @@
+# Arduino / PlatformIO / ESP-IDF build products
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+.cache/
+CMakeFiles/
+sdkconfig.old
+*.elf
+*.map
+*.bin
+*.hex
+*.uf2
+*.o
+*.a
+
+# Private configuration and credentials
+.env
+.env.*
+!.env.example
+secrets.h
+secrets.json
+credentials.h
+wifi_config.json
+wifi_credentials.json
+ota_password.txt
+*.pem
+*.key
+
+# Generated example audio and private recordings
+examples/audio/generated/
+private/
+*.wav
+*.mp3
+*.flac
+*.m4a
+
+# Logs, Python caches, editor/system files
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

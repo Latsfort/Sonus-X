@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Sonus X</title>
+  <desc id="description">Original Sonus X identity: white wordmark, green X and audio waveform on a dark background.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#151d20"/>
+      <stop offset="1" stop-color="#090e11"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#92d64d" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1200" height="320" rx="24" fill="url(#background)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <rect x="45" y="45" width="231" height="230" rx="36" fill="#141e20" stroke="#31423a" stroke-width="2"/>
+  <path d="M78 160h30l14-33 20 70 27-102 25 126 22-61h28" fill="none" stroke="#a1e45e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="329" y="162" fill="#f3f6f5" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="700" letter-spacing="9">SONUS <tspan fill="#a1e45e">X</tspan></text>
+  <text x="335" y="215" fill="#afbfbc" font-family="Arial, Helvetica, sans-serif" font-size="25" letter-spacing="5">CUSTOM CONSOLE AUDIO</text>
+  <rect x="334" y="244" width="70" height="5" rx="2.5" fill="#a1e45e"/>
+</svg>
